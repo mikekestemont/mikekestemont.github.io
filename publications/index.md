@@ -22,7 +22,7 @@ image:
 
 ### Highlights
 * Kestemont, M. & Karsdorp, F., *Het mysterie van de verdwenen ridderromans*. Uitgeverij Letterwerk, 2024. Questa-reeks. ISBN 978-94-6459-835-3 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10807547.svg)](https://zenodo.org/doi/10.5281/zenodo.10807546).
-* Kestemont Mike, Karsdorp Folgert, de Bruijn Elisabeth, Driscoll Matthew, Kapitan Katarzyna A., Ó Macháin Pádraig, Sawyer Daniel, Sleiderink Remco, Chao Anne, "Forgotten books: the application of unseen species models to the survival of culture". *Science* 375:6582(2022), p. 765-769 [[doi]](https://www.science.org/doi/10.1126/science.abl7655) [[video]](https://vimeo.com/677201737) [[website]](https://forgotten-books.netlify.app/).
+* Kestemont Mike, Karsdorp Folgert, de Bruijn Elisabeth, Driscoll Matthew, Kapitan Katarzyna A., Ó Macháin Pádraig, Sawyer Daniel, Sleiderink Remco, Chao Anne, "Forgotten books: the application of unseen species models to the survival of culture". *Science* 375:6582(2022), p. 765-769 [[doi]](https://www.science.org/doi/10.1126/science.abl7655) [[video]](https://youtu.be/ysCsNAdBjfQ) [[website]](https://forgotten-books.netlify.app/).
 * Karsdorp, Folgert; Kestemont, Mike & Riddell, Allen. *Humanities Data Analysis. Case Studies with Python*. Princeton University Press, 2021. ISBN: 9780691172361. 360 pp. [[website]](https://press.princeton.edu/books/hardcover/9780691172361/humanities-data-analysis).
 
 ![book cover](https://pup-assets.imgix.net/onix/images/9780691172361.jpg?w=640&auto=format)
