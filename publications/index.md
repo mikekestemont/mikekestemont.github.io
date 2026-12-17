@@ -30,6 +30,7 @@ image:
 ## Journal papers
 
 ### 2026
+* de Bruijn Elisabeth and Kestemont Mike, "The Proto-Canon of Middle High German Literature. An Empirical Study of ‘Literaturexkurse’ and Transmission". In: Lechtermann Christina & Stock Markus (eds.), *Historische Textpflege. Philologisches Wissen und Können vor den Anfängen der Philologie*, special issue of *Zeitschrift für deutsche Philologie* 145 (2026), Sonderheft, p. 57-76. ISBN 978-3-503-24526-0 [[volume doi]](https://doi.org/10.37307/b.978-3-503-24527-7) [[code & data]](https://doi.org/10.5281/zenodo.20833864).
 * Kestemont Mike, Karsdorp Folgert, Camps Jean-Baptiste, Sleiderink Remco and Chao Anne, 'Saved in translation? Diversity shared in French and Dutch medieval literature'. *Evolutionary human sciences* 8(2026), e7, ISSN 2513-843X. [[doi]](https://doi.org/10.1017/EHS.2026.10036).
 * Kestemont, M., 'Hoe taai zijn boeken?', *Karakter. Tijdschrift van wetenschap* 93(2026) ISSN 1379-0390, p. 15-18.
 
